@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: 'https://fitness-tracker-api-l50w.onrender.com'
+  baseURL: 'https://movie-catalog-system-fjum.onrender.com'
 })
 
 // Attach token to every request automatically
